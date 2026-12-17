@@ -1,0 +1,16 @@
+# Dependencies
+/node_modules
+
+# Angular generated files
+/.angular
+/dist
+
+# Test coverage
+/coverage
+
+# Environment files
+.env
+.env.*
+
+# macOS
+.DS_Store

@@ -1,0 +1,4 @@
+Product catalogue data: public/data/products.json
+Product HTTP service: src/app/core/services/product.service.ts
+Shop state and cart service: src/app/core/services/shop.service.ts
+Shop page: src/app/features/shop/

@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #292725;
+  background: #fbfaf8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --vela-ink: #292725;
+  --vela-paper: #fbfaf8;
+  --vela-clay: #a36f5d;
+  --vela-muted: #766f69;
+  --vela-line: #e9e5df;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: var(--vela-paper); }
+button, input, select { font: inherit; }
+button, a { cursor: pointer; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid var(--vela-clay);
+  outline-offset: 3px;
+}

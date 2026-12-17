@@ -1,0 +1,102 @@
+<section class="checkout-page">
+    <small>ALMOST YOURS</small>
+    <h1>Let's make it <em>official.</em></h1>
+@if(shop.cart().length){
+    <div class="layout">
+   <form [formGroup]="checkoutForm" (ngSubmit)="placeOrder()">
+        <h2>Delivery details</h2>
+        <div class="two">
+            <label>First name
+                <input formControlName="firstName">
+                @if (checkoutForm.get('firstName')?.invalid &&
+                checkoutForm.get('firstName')?.touched) {
+                <small class="error">First name is required.</small>
+                }
+            </label>
+            <label>Last name
+                <input formControlName="lastName">
+                @if (checkoutForm.get('lastName')?.invalid && checkoutForm.get('lastName')?.touched) {
+                <small class="error">Last name is required.</small>
+                }
+            </label>
+        </div>
+        <label>Email address
+            <input type="email" formControlName="email">
+            @if (checkoutForm.get('email')?.invalid && checkoutForm.get('email')?.touched) {
+            <small class="error">
+                @if (checkoutForm.get('email')?.errors?.['required']) {
+                Email address is required.
+                } @else {
+                Please enter a valid email address.
+                }
+            </small>
+            }
+        </label>
+        <label>Address<input formControlName="address">
+            @if (checkoutForm.get('address')?.invalid && checkoutForm.get('address')?.touched) {
+            <small class="error">Address is required.</small>
+            }
+        </label>
+        <div class="two">
+            <label>Town / City<input formControlName="city">
+                @if (checkoutForm.get('city')?.invalid && checkoutForm.get('city')?.touched) {
+                <small class="error">Town / City is required.</small>
+                }
+            </label>
+            <label>Postcode<input formControlName="postcode">
+                @if (checkoutForm.get('postcode')?.invalid &&
+                checkoutForm.get('postcode')?.touched) {
+                <small class="error">
+                    @if (checkoutForm.get('postcode')?.errors?.['required']) {
+                    Postcode is required.
+                    } @else {
+                    Please enter a valid UK postcode.
+                    }
+                </small>
+                }
+            </label>
+        </div>
+        <p class="note">Demo checkout only — no real payment will be taken.</p>
+        <button type="submit">Place order · {{shop.total()|currency:'GBP'}}</button>
+    </form>
+    <aside>
+        <section class="delivery-preview">
+            <h2>Delivery details preview</h2>
+        
+            <p>
+                <strong>Name:</strong>
+                {{ customerDetails.firstName }} {{ customerDetails.lastName }}
+            </p>
+        
+            <p>
+                <strong>Email:</strong>
+                {{ customerDetails.email }}
+            </p>
+        
+            <p>
+                <strong>Address:</strong>
+                {{ customerDetails.address }}
+            </p>
+        
+            <p>
+                <strong>City:</strong>
+                {{ customerDetails.city }}
+            </p>
+        
+            <p>
+                <strong>Postcode:</strong>
+                {{ customerDetails.postcode }}
+            </p>
+        </section>
+        <h2>Your order</h2>
+        @for(item of shop.cart();track item.product.id){
+            <p>{{item.product.name}} × {{item.quantity}} <b>{{item.product.price*item.quantity|currency:'GBP'}}</b></p>
+        }<hr>
+        <p>Total <b>{{shop.total()|currency:'GBP'}}</b></p>
+    </aside>
+</div>
+}
+@else{
+    <p>Your bag is empty. <a href="/shop">Return to shop</a></p>
+}
+</section>

@@ -1,0 +1,45 @@
+<section class="intro">
+  <small>THE VELA COLLECTION</small>
+  <h1>Find your <em>fit.</em></h1>
+  <p>Thoughtful wardrobe staples, bags and finishing touches for wherever the day takes you.</p>
+</section>
+<section class="layout">
+  <aside>
+    <h3>Shop by edit</h3>
+    <button [class.active]="category()==='All'" (click)="category.set('All')">All pieces</button>
+    @for(cat of ['Clothing','Bags','Accessories'];track cat){
+      <button [class.active]="category()===cat" (click)="category.set(cat)">{{cat}}</button>
+    }
+  </aside>
+  <div class="content">
+    <div class="toolbar">
+      <span>{{visibleProducts().length}} pieces</span>
+      <input type="search" placeholder="Search the collection..." [ngModel]="searchTerm()" (ngModelChange)="searchTerm.set($event)">
+      <select [ngModel]="sortBy()" (ngModelChange)="sortBy.set($event)">
+        <option value="featured">Featured</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+        <option value="rating">Top rated</option>
+      </select>
+    </div>
+    @if(shop.isLoadingProducts()){
+      <p class="empty">Loading the collection...</p>
+    }
+    @if(shop.productLoadError()){
+    <div class="empty">
+      <p>{{shop.productLoadError()}}</p>
+      <button type="button" (click)="shop.loadProducts()">
+        Try again
+      </button>
+    </div>
+    }
+    <div class="grid">
+      @for(product of visibleProducts();track product.id){
+        <app-product-card [product]="product" [wishlisted]="shop.isWishlisted(product.id)" (add)="add($event)" (wishlist)="toggleWishlist($event)"></app-product-card>
+      }
+    </div>
+    @if(!shop.isLoadingProducts() && !shop.productLoadError() && visibleProducts().length===0){
+    <p class="empty">Nothing found just yet. Try another search.</p>
+    }
+  </div>
+</section>

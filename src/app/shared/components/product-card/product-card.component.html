@@ -1,0 +1,48 @@
+<article class="product-card">
+  <div class="product-image">
+    <a class="image-link" [routerLink]="['/products', product().id]" [attr.aria-label]="'View ' + product().name">
+      @if (!imageUnavailable()) {
+        <img
+          [src]="product().image"
+          [alt]="product().name"
+          loading="lazy"
+          (error)="onImageError()">
+      } @else {
+        <div class="image-fallback" aria-label="Product image unavailable">
+          <span>VELA</span>
+          <small>IMAGE COMING SOON</small>
+        </div>
+      }
+    </a>
+
+    @if (product().badge) {
+      <span class="product-badge">{{ product().badge }}</span>
+    }
+
+    <button
+      class="wishlist-button"
+      [class.is-selected]="wishlisted()"
+      type="button"
+      (click)="wishlist.emit(product())"
+      [attr.aria-label]="wishlisted() ? 'Remove ' + product().name + ' from wishlist' : 'Add ' + product().name + ' to wishlist'"
+      [attr.aria-pressed]="wishlisted()">
+      {{ wishlisted() ? '♥' : '♡' }}
+    </button>
+
+    <button class="quick-add" type="button" (click)="add.emit(product())">
+      <span>ADD TO BAG</span><span aria-hidden="true">＋</span>
+    </button>
+  </div>
+
+  <div class="product-info">
+    <div class="product-copy">
+      <p class="product-category">{{ product().category }}</p>
+      <h3><a [routerLink]="['/products', product().id]">{{ product().name }}</a></h3>
+      <div class="product-rating" [attr.aria-label]="product().rating + ' out of 5 stars'">
+        <span aria-hidden="true">★★★★★</span>
+        <small>{{ product().rating }} <span class="review-count">({{ product().reviews }})</span></small>
+      </div>
+    </div>
+    <strong class="product-price">{{ product().price | currency:'GBP':'symbol':'1.2-2' }}</strong>
+  </div>
+</article>

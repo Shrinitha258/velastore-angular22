@@ -1,0 +1,88 @@
+[
+  {
+    "id": 1,
+    "name": "The Everyday Trench",
+    "category": "Clothing",
+    "price": 89,
+    "rating": 4.9,
+    "reviews": 128,
+    "image": "https://static.ticimax.cloud/cdn-cgi/image/width%3D-%2Cquality%3D85/6924/uploads/urunresimleri/buyuk/kemerli-bej-uzun-trenckot--902c-.jpg",
+    "badge": "VELA FAVOURITE",
+    "featured": true,
+    "description": "A relaxed, versatile layer with a clean silhouette. Made for the in-between moments and the everyday plans."
+  },
+  {
+    "id": 2,
+    "name": "Relaxed Tailored Shirt",
+    "category": "Clothing",
+    "price": 54,
+    "rating": 4.8,
+    "reviews": 86,
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=85",
+    "featured": true,
+    "description": "An easy-fitting wardrobe staple with considered proportions. Wear it tucked, loose or layered."
+  },
+  {
+    "id": 3,
+    "name": "The Weekend Shoulder Bag",
+    "category": "Bags",
+    "price": 68,
+    "rating": 4.7,
+    "reviews": 94,
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85",
+    "badge": "BESTSELLER",
+    "featured": true,
+    "description": "A softly structured everyday bag with room for the things you like to keep close."
+  },
+  {
+    "id": 4,
+    "name": "Soft Structure Knit",
+    "category": "Clothing",
+    "price": 62,
+    "rating": 4.9,
+    "reviews": 62,
+    "image": "https://cafe24img.poxo.com/thomasmore1/web/product/medium/202510/56861c74a127e933fc69dd0daa457aa3.jpg",
+    "featured": true,
+    "description": "A tactile knit designed for effortless layering, slow weekends and cooler evenings."
+  },
+  {
+    "id": 5,
+    "name": "Sculpted Hoop Earrings",
+    "category": "Accessories",
+    "price": 29,
+    "rating": 4.6,
+    "reviews": 73,
+    "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=85",
+    "description": "A modern everyday pair with a softly sculptural shape and just the right amount of shine."
+  },
+  {
+    "id": 6,
+    "name": "The City Tote",
+    "category": "Bags",
+    "price": 45,
+    "rating": 4.8,
+    "reviews": 41,
+    "image": "https://swaine.london/cdn/shop/products/TheSwaineToteTape-1_600x.jpg?v=1679679252",
+    "description": "A roomy carry-all for busy days, last-minute plans and everything in between."
+  },
+  {
+    "id": 7,
+    "name": "Everyday Leather Belt",
+    "category": "Accessories",
+    "price": 32,
+    "rating": 4.5,
+    "reviews": 110,
+    "image": "https://messentiellondon.com/cdn/shop/files/mens-luxury-basic-leather-belt-for-casual-style.jpg?crop=center&height=1200&v=1696612715&width=1200",
+    "description": "A simple finishing detail that brings a little definition to your favourite outfits."
+  },
+  {
+    "id": 8,
+    "name": "Relaxed Wide-Leg Trousers",
+    "category": "Clothing",
+    "price": 72,
+    "rating": 4.7,
+    "reviews": 57,
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=85",
+    "description": "An easy, fluid shape with a comfortable fit. A dependable piece for workdays and weekends."
+  }
+]

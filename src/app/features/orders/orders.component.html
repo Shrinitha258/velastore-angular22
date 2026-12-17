@@ -1,0 +1,4 @@
+<section class="orders"><small>THE GOOD STUFF</small><h1>Your <em>orders.</em></h1>
+@for(order of shop.orders();track order.id){<article><div><small>ORDER {{order.id}}</small><h3>{{order.date}}</h3><p>{{order.items.length}} product line(s)</p></div><b>{{order.total|currency:'GBP'}}</b><span>✓ Placed</span></article>}
+@if(!shop.orders().length){<div class="empty"><h2>No orders yet.</h2><p>Your next favourite could be just around the corner.</p></div>}
+</section>
