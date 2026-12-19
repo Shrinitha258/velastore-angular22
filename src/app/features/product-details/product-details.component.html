@@ -1,1 +1,19 @@
-@if(product();as p){<section class="detail"><img [src]="p.image" [alt]="p.name"><div><small>{{p.category}}</small><h1>{{p.name}}</h1><p class="rating">★★★★★ {{p.rating}} · {{p.reviews}} reviews</p><h2>{{p.price|currency:'GBP'}}</h2><p>{{p.description}}</p><button (click)="shop.addToCart(p)">Add to bag ↗</button><button class="wish" (click)="shop.toggleWishlist(p.id)">{{shop.isWishlisted(p.id)?'♥ Saved':'♡ Save to wishlist'}}</button><a routerLink="/shop">← Back to shop</a></div></section>}@else{<p class="not-found">Product not found.</p>}
+@if(product();as p){
+    <section class="detail">
+        <img [src]="p.image" [alt]="p.name">
+        <div>
+            <small>{{p.category}}</small>
+            <h1>{{p.name}}</h1>
+            <p class="rating">★★★★★ {{p.rating}} · {{p.reviews}} reviews</p>
+            <h2>{{p.price|currency:'GBP'}}</h2>
+            <p>{{p.description}}</p>
+            <button (click)="shop.addToCart(p)">Add to bag ↗</button>
+            <button class="wish" (click)="shop.toggleWishlist(p.id)">
+                {{shop.isWishlisted(p.id)?'♥ Saved':'♡ Save to wishlist'}}
+            </button>
+            <a routerLink="/shop">← Back to shop</a>
+        </div>
+    </section>
+} @else {
+    <p class="not-found">Product not found.</p>
+}

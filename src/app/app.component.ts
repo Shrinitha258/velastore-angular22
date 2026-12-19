@@ -11,6 +11,7 @@ import { ShopService } from './core/services/shop.service';
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })
+
 export class AppComponent {
   readonly shop = inject(ShopService);
 

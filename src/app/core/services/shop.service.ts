@@ -15,11 +15,11 @@ export class ShopService {
   readonly orders = signal<Order[]>(this.readData('shopease-orders', []));
 
   readonly cartCount = computed(() =>
-    this.cart().reduce((total, item) => total + item.quantity, 0)
+    this.cart().reduce((total, item) => total + item?.quantity, 0)
   );
 
   readonly subtotal = computed(() =>
-    this.cart().reduce((total, item) => total + item.product.price * item.quantity, 0)
+    this.cart().reduce((total, item) => total + (item?.product?.price || 0) * (item?.quantity || 0), 0)
   );
 
   readonly shipping = computed(() => {
@@ -60,12 +60,12 @@ export class ShopService {
 
   addToCart(product: Product): void {
     const currentCart = this.cart();
-    const existingItem = currentCart.find(item => item.product.id === product.id);
+    const existingItem = currentCart?.find(item => item?.product?.id === product?.id);
     let updatedCart: CartItem[];
 
     if (existingItem) {
-      updatedCart = currentCart.map(item => {
-        if (item.product.id === product.id) {
+      updatedCart = currentCart?.map(item => {
+        if (item?.product?.id === product?.id) {
           return { ...item, quantity: item.quantity + 1 };
         }
         return item;
@@ -81,19 +81,19 @@ export class ShopService {
   updateQuantity(productId: number, quantity: number): void {
     const updatedCart = this.cart()
       .map(item => {
-        if (item.product.id === productId) {
-          return { ...item, quantity: item.quantity + quantity };
+        if (item?.product?.id === productId) {
+          return { ...item, quantity: (item?.quantity || 0) + quantity };
         }
         return item;
       })
-      .filter(item => item.quantity > 0);
+      .filter(item => (item?.quantity || 0) > 0);
 
     this.cart.set(updatedCart);
     this.saveData('shopease-cart', updatedCart);
   }
 
   removeFromCart(productId: number): void {
-    const updatedCart = this.cart().filter(item => item.product.id !== productId);
+    const updatedCart = this.cart().filter(item => item?.product?.id !== productId);
     this.cart.set(updatedCart);
     this.saveData('shopease-cart', updatedCart);
   }
@@ -103,7 +103,7 @@ export class ShopService {
     let updatedWishlist: number[];
 
     if (currentWishlist.includes(productId)) {
-      updatedWishlist = currentWishlist.filter(id => id !== productId);
+      updatedWishlist = currentWishlist?.filter(id => id !== productId);
     } else {
       updatedWishlist = [...currentWishlist, productId];
     }
@@ -138,6 +138,6 @@ export class ShopService {
   }
 
   deleteProduct(productId: number): void {
-    this.products.update(products => products.filter(product => product.id !== productId));
+    this.products.update(products => products?.filter(product => product?.id !== productId));
   }
 }
