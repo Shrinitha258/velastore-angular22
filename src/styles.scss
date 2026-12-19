@@ -11,11 +11,23 @@
   --vela-muted: #766f69;
   --vela-line: #e9e5df;
 }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; min-width: 320px; background: var(--vela-paper); }
-button, input, select { font: inherit; }
-button, a { cursor: pointer; }
+* { 
+  box-sizing: border-box; 
+}
+html { 
+  scroll-behavior: smooth; 
+}
+body { 
+  margin: 0; 
+  min-width: 320px; 
+  background: var(--vela-paper); 
+}
+button, input, select { 
+  font: inherit; 
+}
+button, a { 
+  cursor: pointer; 
+}
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
   outline: 2px solid var(--vela-clay);
   outline-offset: 3px;

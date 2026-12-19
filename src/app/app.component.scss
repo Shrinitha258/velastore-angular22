@@ -11,8 +11,16 @@
   font-size: 9px;
   letter-spacing: .14em;
 }
-.announcement span:nth-child(2) { color: #b88b78; }
-main { min-height: 65vh; }
+.announcement span:nth-child(2) { 
+  color: #b88b78; 
+}
+main { 
+  min-height: 65vh; 
+}
 @media (max-width: 520px) {
-  .announcement { font-size: 8px; gap: 7px; letter-spacing: .08em; }
+  .announcement { 
+    font-size: 8px; 
+    gap: 7px; 
+    letter-spacing: .08em; 
+  }
 }

@@ -1,1 +1,74 @@
-.admin{max-width:950px;margin:45px auto;padding:20px}.admin>small{letter-spacing:2px;color:#899087}h1{font:500 42px Manrope}em{font-family:Georgia,serif;color:#74836f}.admin>p{color:#858b83;font-size:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0}.stats article{background:#f7f7f2;padding:18px;display:flex;flex-direction:column;gap:7px}.stats b{font:600 26px Manrope}.product{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid #e7e8e1;font-size:12px}.product button{background:none;color:#a45c4c;cursor:pointer}form{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:10px}input,select{padding:12px;border:1px solid #e7e8e1;min-width:0}form button{background:#334b3b;color:white;border:0;padding:12px;cursor:pointer}@media(max-width:700px){form{grid-template-columns:1fr 1fr}.product{gap:10px}}
+.admin{
+    max-width:950px;
+    margin:45px auto;
+    padding:20px
+}
+.admin>small{
+    letter-spacing:2px;
+    color:#899087
+}
+h1{
+    font:500 42px Manrope
+}
+em{
+    font-family:Georgia,serif;
+    color:#74836f
+}
+.admin>p{
+    color:#858b83;
+    font-size:12px
+}
+.stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px;
+    margin:28px 0
+}
+.stats article{
+    background:#f7f7f2;
+    padding:18px;
+    display:flex;
+    flex-direction:column;
+    gap:7px
+}
+.stats b{
+    font:600 26px Manrope
+}
+.product{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:13px 0;
+    border-bottom:1px solid #e7e8e1;
+    font-size:12px
+}
+.product button{
+    background:none;
+    color:#a45c4c;
+    cursor:pointer
+}
+form{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr auto;
+    gap:10px
+}
+input,select{
+    padding:12px;
+    border:1px solid #e7e8e1;
+    min-width:0
+}
+form button{
+    background:#334b3b;
+    color:white;
+    border:0;
+    padding:12px;
+    cursor:pointer
+}
+@media(max-width:700px){
+    form{
+        grid-template-columns:1fr 1fr
+    }
+    .product{
+        gap:10px
+    }
+}

@@ -1,3 +1,103 @@
-.page{padding:45px 7% 85px}.page>small{letter-spacing:2px;color:#899087}h1{font:500 42px Manrope;margin:12px 0 30px}em{font-family:Georgia,serif;color:#74836f}.layout{display:grid;grid-template-columns:1.5fr .8fr;gap:45px}article{display:flex;gap:17px;padding-bottom:22px;margin-bottom:22px;border-bottom:1px solid #e7e8e1}article img{width:115px;height:125px;object-fit:cover}.info{flex:1}.info h3{font-size:13px}.info p{font-size:12px;color:#737b72}.quantity{display:flex;border:1px solid #e7e8e1;width:max-content}.quantity button{background:white;padding:7px 11px;cursor:pointer}.quantity span{padding:7px;font-size:11px}.remove{align-self:end;background:none;color:#a45c4c;font-size:10px;cursor:pointer}
-aside{border:1px solid #e7e8e1;padding:23px;height:max-content}aside h2{font:600 18px Manrope}aside p{display:flex;justify-content:space-between;font-size:12px}.total{font-size:15px}.checkout,.empty a{display:block;text-align:center;background:#334b3b;color:white;text-decoration:none;padding:14px;font-size:12px}.empty{text-align:center;padding:55px}.empty p{color:#858b83}
-@media(max-width:700px){.layout{grid-template-columns:1fr}.page{padding:35px 5%}}
+.page{
+    padding:45px 7% 85px
+}
+.page>small{
+    letter-spacing:2px;
+    color:#899087
+}
+h1{
+    font:500 42px Manrope;
+    margin:12px 0 30px
+}
+em{
+    font-family:Georgia,serif;
+    color:#74836f
+}
+.layout{
+    display:grid;
+    grid-template-columns:1.5fr .8fr;
+    gap:45px
+}
+article{
+    display:flex;
+    gap:17px;
+    padding-bottom:22px;
+    margin-bottom:22px;
+    border-bottom:1px solid #e7e8e1
+}
+article img{
+    width:115px;
+    height:125px;
+    object-fit:cover
+}
+.info{
+    flex:1
+}
+.info h3{
+    font-size:13px
+}
+.info p{
+    font-size:12px;
+    color:#737b72
+}
+.quantity{
+    display:flex;
+    border:1px solid #e7e8e1;
+    width:max-content
+}
+.quantity button{
+    background:white;
+    padding:7px 11px;
+    cursor:pointer
+}
+.quantity span{
+    padding:7px;
+    font-size:11px
+}
+.remove{
+    align-self:end;
+    background:none;
+    color:#a45c4c;
+    font-size:10px;
+    cursor:pointer
+}
+aside{
+    border:1px solid #e7e8e1;
+    padding:23px;
+    height:max-content
+}
+aside h2{
+    font:600 18px Manrope
+}
+aside p{
+    display:flex;
+    justify-content:space-between;
+    font-size:12px
+}
+.total{
+    font-size:15px
+}
+.checkout,.empty a{
+    display:block;
+    text-align:center;
+    background:#334b3b;
+    color:white;
+    text-decoration:none;
+    padding:14px;
+    font-size:12px
+}
+.empty{
+    text-align:center;
+    padding:55px
+}
+.empty p{
+    color:#858b83
+}
+@media(max-width:700px){
+    .layout{
+        grid-template-columns:1fr
+    }
+    .page{
+        padding:35px 5%
+    }
+}
