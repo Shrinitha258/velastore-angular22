@@ -1,45 +1,146 @@
-.orders{
-    max-width:900px;
-    margin:45px auto;
-    padding:20px
+
+.orders {
+  max-width: 900px;
+  margin: 45px auto;
+  padding: 20px;
+  color: var(--vela-forest);
 }
-.orders>small{
-    letter-spacing:2px;
-    color:#899087
+
+.orders > small {
+  letter-spacing: 2px;
+  color: var(--vela-moss);
+  font-size: 10px;
+  font-weight: 700;
 }
-h1{
-    font:500 42px Manrope
+
+h1 {
+  font-family: var(--vela-font-display);
+  font-size: 42px;
+  font-weight: 500;
+  letter-spacing: -1.8px;
+  margin: 12px 0 30px;
 }
-em{
-    font-family:Georgia,serif;
-    color:#74836f
+
+em {
+  font-style: normal;
+  color: var(--vela-moss);
+  font-weight: 400;
 }
-article{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    padding:20px;
-    border:1px solid #e7e8e1;
-    margin:12px 0
+
+article {
+  padding: 20px;
+  border: 1px solid var(--vela-stone);
+  margin: 12px 0;
 }
-article h3{
-    font-size:13px;
-    margin:8px 0
+
+.order-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
 }
-article p{
-    font-size:10px;
-    color:#858b83
+
+.order-summary > div > small {
+  color: var(--vela-moss);
+  font-size: 10px;
+  letter-spacing: 1px;
 }
-article>span{
-    background:#edf3eb;
-    color:#52704f;
-    padding:7px;
-    font-size:10px
+
+.order-summary h3 {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 8px 0;
 }
-.empty{
-    text-align:center;
-    padding:55px
+
+.order-summary p {
+  font-size: 11px;
+  color: var(--vela-secondary-text);
+  margin-bottom: 0;
 }
-.empty p{
-    color:#858b83
+
+.order-summary > b {
+  font-size: 13px;
+}
+
+.order-summary > span {
+  background: var(--vela-mist);
+  color: var(--vela-forest);
+  padding: 7px 10px;
+  font-size: 10px;
+}
+
+.order-summary button {
+  border: 1px solid var(--vela-stone);
+  background: transparent;
+  color: var(--vela-forest);
+  padding: 9px 12px;
+  font-size: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.order-summary button:hover {
+  background: var(--vela-mist);
+}
+
+.order-details {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--vela-stone);
+}
+
+.order-details h4 {
+  margin: 0 0 15px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.order-item,
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 9px 0;
+  font-size: 11px;
+  color: var(--vela-secondary-text);
+}
+
+.order-item b,
+.order-total b {
+  color: var(--vela-forest);
+}
+
+.order-total {
+  border-top: 1px solid var(--vela-stone);
+  margin-top: 8px;
+  padding-top: 15px;
+  font-weight: 600;
+}
+
+.empty {
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.empty p {
+  color: var(--vela-secondary-text);
+}
+
+@media (max-width: 650px) {
+  .orders {
+    margin: 30px auto;
+    padding: 20px 5%;
+  }
+
+  .order-summary {
+    flex-wrap: wrap;
+  }
+
+  .order-summary > div {
+    flex-basis: 100%;
+  }
+
+  .order-summary button {
+    margin-left: auto;
+  }
 }

@@ -10,7 +10,7 @@ describe('FooterComponent', () => {
     fixture.detectChanges();
   });
   
-  it('renders the VelaStore brand', () => {
-  expect(fixture.nativeElement.textContent).toContain('VelaStore');
-});
+  it('renders the VELA brand', () => {
+    expect(fixture.nativeElement.textContent).toContain('VELA');
+  });
 });

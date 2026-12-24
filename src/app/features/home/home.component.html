@@ -1,45 +1,138 @@
+
 <section class="hero">
   <div class="hero-copy">
-    <p class="eyebrow">THE VELA EDIT&nbsp; / &nbsp;01 — NEW SEASON</p>
-    <h1>Wear what<br>moves <em>you.</em></h1>
-    <p class="intro">A considered collection of everyday pieces, modern silhouettes and little details that make getting dressed feel like you.</p>
-    <a class="primary-link" routerLink="/shop">DISCOVER THE COLLECTION <span aria-hidden="true">↗</span></a>
-    <div class="hero-footnote"><span>01</span><span>PERSONAL STYLE, NO RULES</span></div>
+    <p class="eyebrow">VELA / A MORE CONSIDERED WARDROBE</p>
+
+    <h1>
+      A different kind<br />
+      of <span>everyday.</span>
+    </h1>
+
+    <p class="intro">
+      Pieces chosen with intention. Everyday essentials that leave
+      room for your own way of dressing.
+    </p>
+
+    <a class="primary-link" routerLink="/shop">
+      EXPLORE THE COLLECTION
+      <span aria-hidden="true">↗</span>
+    </a>
+
+    <div class="hero-footnote">
+      <span>01</span>
+      <span>FORM FOLLOWS FEELING</span>
+    </div>
   </div>
+
   <div class="hero-visual">
-    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1500&q=90" alt="Friends exploring a contemporary fashion collection">
-    <span class="image-caption">A LITTLE MORE YOU.</span>
+    <img
+      src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1500&q=90"
+      alt="People exploring a contemporary fashion collection"
+    />
+
+    <div class="image-index">
+      <span>THE VELA EDIT</span>
+      <span>NO. 001 — EVERYDAY</span>
+    </div>
+
+    <span class="image-caption">MADE TO FEEL LIKE YOU.</span>
   </div>
 </section>
 
 <section class="category-section">
   <div class="section-heading">
-    <div><p class="eyebrow">FIND YOUR FEEL</p><h2>Made for your kind of day.</h2></div>
-    <a routerLink="/shop">SHOP EVERYTHING ↗</a>
+    <div>
+      <p class="eyebrow">EXPLORE BY CATEGORY / 01—03</p>
+      <h2>Start with what feels right.</h2>
+    </div>
+
+    <a routerLink="/shop">ALL PIECES ↗</a>
   </div>
+
   <div class="category-grid">
-    <a class="category-card clothing" routerLink="/shop"><img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=900&q=85" alt="Contemporary clothing edit"><span>01 / CLOTHING</span><b>Everyday layers</b></a>
-    <a class="category-card bags" routerLink="/shop"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=85" alt="Neutral leather handbag"><span>02 / BAGS</span><b>Carry your day</b></a>
-    <a class="category-card details" routerLink="/shop"><img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=85" alt="Minimal jewellery details"><span>03 / ACCESSORIES</span><b>The finishing touch</b></a>
+    <a class="category-card clothing" routerLink="/shop">
+      <img
+        src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=900&q=85"
+        alt="Contemporary clothing"
+      />
+      <span>01 / CLOTHING</span>
+      <b>Everyday forms</b>
+      <span class="category-arrow" aria-hidden="true">↗</span>
+    </a>
+
+    <a class="category-card bags" routerLink="/shop">
+      <img
+        src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=85"
+        alt="Leather handbag"
+      />
+      <span>02 / BAGS</span>
+      <b>Carry essentials</b>
+      <span class="category-arrow" aria-hidden="true">↗</span>
+    </a>
+
+    <a class="category-card details" routerLink="/shop">
+      <img
+        src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=85"
+        alt="Minimal jewellery"
+      />
+      <span>03 / ACCESSORIES</span>
+      <b>Finishing details</b>
+      <span class="category-arrow" aria-hidden="true">↗</span>
+    </a>
   </div>
 </section>
 
 <section class="brand-note">
-  <span>LESS, BUT BETTER.</span>
-  <p>Good style isn't about having more. It's about finding the pieces that feel right, and making them your own.</p>
-  <span>— THE VELA POINT OF VIEW</span>
+  <span class="brand-note-index">A VELA PRINCIPLE / 001</span>
+
+  <h2>
+    Less noise.<br />
+    <em>More of you.</em>
+  </h2>
+
+  <p>
+    A wardrobe doesn't need to say everything.
+    Just enough to say something about you.
+  </p>
+
+  <span class="brand-note-signature">FORM FOLLOWS FEELING — VELA</span>
 </section>
 
 <section class="featured">
   <div class="section-heading">
-    <div><p class="eyebrow">THE CURRENT LINE-UP</p><h2>Pieces worth keeping.</h2></div>
-    <a routerLink="/shop">VIEW ALL PIECES ↗</a>
+    <div>
+      <p class="eyebrow">A CLOSER LOOK / SELECTED PIECES</p>
+      <h2>Worth making room for.</h2>
+    </div>
+
+    <a routerLink="/shop">VIEW THE COLLECTION ↗</a>
   </div>
-  <div class="grid">@for(product of featured;track product.id){<app-product-card [product]="product" [wishlisted]="shop.isWishlisted(product.id)" (add)="add($event)" (wishlist)="toggleWishlist($event)"></app-product-card>}</div>
+
+  <div class="grid">
+    @for (product of featured; track product.id) {
+      <app-product-card
+        [product]="product"
+        [wishlisted]="shop.isWishlisted(product.id)"
+        (add)="add($event)"
+        (wishlist)="toggleWishlist($event)"
+      ></app-product-card>
+    }
+  </div>
 </section>
 
 <section class="newsletter-note">
-  <p class="eyebrow">A NOTE FROM VELA</p>
-  <h2>Your wardrobe.<br><em>Your rules.</em></h2>
-  <a routerLink="/shop">FIND YOUR NEXT FAVOURITE ↗</a>
+  <p class="eyebrow">THE VELA POINT OF VIEW</p>
+
+  <h2>Make it yours.</h2>
+
+  <p>
+    Find the pieces. Build your own combinations.
+    Wear them your way.
+  </p>
+
+  <a routerLink="/shop">
+    FIND YOUR EVERYDAY ↗
+  </a>
+
+  <span class="newsletter-index">VELA — EST. FOR EVERYDAY</span>
 </section>

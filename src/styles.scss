@@ -1,34 +1,73 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
 :root {
-  font-family: 'DM Sans', sans-serif;
-  color: #292725;
-  background: #fbfaf8;
+  /* Brand colours */
+  --vela-porcelain: #F4F5F0;
+  --vela-forest: #202720;
+  --vela-lichen: #A3B69A;
+  --vela-mist: #D7DED2;
+  --vela-moss: #858B7E;
+  --vela-stone: #E5E7DF;
+
+  /* Text colours */
+  --vela-secondary-text: #626A60;
+
+  /* Typography */
+  --vela-font-body: 'Manrope', sans-serif;
+  --vela-font-display: 'Manrope', sans-serif;
+
+  /* Legacy aliases — retained for existing components */
+  --vela-ink: var(--vela-forest);
+  --vela-paper: var(--vela-porcelain);
+  --vela-clay: var(--vela-moss);
+  --vela-muted: var(--vela-secondary-text);
+  --vela-line: var(--vela-stone);
+
+  font-family: var(--vela-font-body);
+  color: var(--vela-forest);
+  background: var(--vela-porcelain);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  --vela-ink: #292725;
-  --vela-paper: #fbfaf8;
-  --vela-clay: #a36f5d;
-  --vela-muted: #766f69;
-  --vela-line: #e9e5df;
 }
-* { 
-  box-sizing: border-box; 
+
+* {
+  box-sizing: border-box;
 }
-html { 
-  scroll-behavior: smooth; 
+
+html {
+  scroll-behavior: smooth;
 }
-body { 
-  margin: 0; 
-  min-width: 320px; 
-  background: var(--vela-paper); 
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--vela-porcelain);
+  color: var(--vela-forest);
+  font-family: var(--vela-font-body);
 }
-button, input, select { 
-  font: inherit; 
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
 }
-button, a { 
-  cursor: pointer; 
+
+button,
+a {
+  cursor: pointer;
 }
-a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
-  outline: 2px solid var(--vela-clay);
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--vela-moss);
   outline-offset: 3px;
+}
+
+img {
+  max-width: 100%;
 }

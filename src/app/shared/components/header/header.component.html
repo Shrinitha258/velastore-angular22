@@ -1,15 +1,39 @@
+
 <header class="header">
-  <a class="brand" routerLink="/" aria-label="VelaStore home">
-    <span class="brand-name">vela<span>store</span></span>
-    <span class="brand-note">DRESS LIKE YOURSELF</span>
+  <a class="brand" routerLink="/" aria-label="VELA home">
+    <span class="brand-mark" aria-hidden="true">
+      <span></span>
+      <span></span>
+    </span>
+
+    <span class="brand-name">VELA</span>
   </a>
+
   <nav aria-label="Main navigation">
-    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Home</a>
-    <a routerLink="/shop" routerLinkActive="active">New in</a>
-    <a routerLink="/wishlist" routerLinkActive="active">Wishlist</a>
-    <a routerLink="/orders" routerLinkActive="active">My orders</a>
+    <a
+      routerLink="/"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      Home
+    </a>
+
+    <a routerLink="/shop" routerLinkActive="active">
+      Shop
+    </a>
+
+    <a routerLink="/wishlist" routerLinkActive="active">
+      Wishlist
+    </a>
+
+    <a routerLink="/orders" routerLinkActive="active">
+      Orders
+    </a>
   </nav>
+
   <a class="bag" routerLink="/cart" aria-label="Shopping bag">
-    <span>Bag</span><b>{{ cartCount() }}</b>
+    <span class="bag-label">Bag</span>
+    <span class="bag-count">{{ cartCount() }}</span>
+    <span class="bag-arrow" aria-hidden="true">↗</span>
   </a>
 </header>
