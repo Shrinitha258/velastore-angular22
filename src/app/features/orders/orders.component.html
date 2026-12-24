@@ -1,20 +1,51 @@
 <section class="orders">
-    <small>THE GOOD STUFF</small>
-    <h1>Your <em>orders.</em></h1>
-@for(order of shop.orders();track order.id){
+  <small>THE GOOD STUFF</small>
+  <h1>Your <em>orders.</em></h1>
+
+  @for (order of shop.orders(); track order.id) {
     <article>
+      <div class="order-summary">
         <div>
-            <small>ORDER {{order.id}}</small>
-            <h3>{{order.date}}</h3>
-            <p>{{order.items.length}} product line(s)</p>
+          <small>ORDER {{order.id}}</small>
+          <h3>{{order.date}}</h3>
+          <p>{{order.items.length}} product line(s)</p>
         </div>
-        <b>{{order.total|currency:'GBP'}}</b>
+
+        <b>{{order.total | currency:'GBP'}}</b>
         <span>✓ Placed</span>
-    </article>}
-@if(!shop.orders().length){
+
+        <button
+          type="button"
+          (click)="toggleOrder(order.id)"
+          [attr.aria-expanded]="expandedOrderId() === order.id">
+          {{expandedOrderId() === order.id ? 'Close −' : 'View details +'}}
+        </button>
+      </div>
+
+      @if (expandedOrderId() === order.id) {
+        <div class="order-details">
+          <h4>Items in this order</h4>
+
+          @for (item of order.items; track item.product.id) {
+            <div class="order-item">
+              <span>{{item.product.name}} × {{item.quantity}}</span>
+              <b>{{item.product.price * item.quantity | currency:'GBP'}}</b>
+            </div>
+          }
+
+          <div class="order-total">
+            <span>Order total</span>
+            <b>{{order.total | currency:'GBP'}}</b>
+          </div>
+        </div>
+      }
+    </article>
+  }
+
+  @if (!shop.orders().length) {
     <div class="empty">
-        <h2>No orders yet.</h2>
-        <p>Your next favourite could be just around the corner.</p>
+      <h2>No orders yet.</h2>
+      <p>Your next favourite could be just around the corner.</p>
     </div>
-}
+  }
 </section>

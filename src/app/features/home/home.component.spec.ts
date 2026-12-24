@@ -25,7 +25,7 @@ describe('HomeComponent', () => {
   });
 
   it('renders the hero heading', () => {
-    expect(fixture.nativeElement.textContent).toContain('Wear what');
+    expect(fixture.nativeElement.textContent).toContain('A different kind of everyday.');
   });
 
   it('should add a product to the cart', () => {
